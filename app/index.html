@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dompet Keluarga — Anggaran Rumah Tangga Keluarga Santoso</title>
+  <meta name="description" content="Dompet Keluarga: situs anggaran rumah tangga Keluarga Santoso — dashboard, transaksi, anggaran, tujuan menabung, tagihan rutin, dan laporan bulanan. Semua data tersimpan di perangkat, tanpa jaringan.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="logo">🏠 Dompet <span>Keluarga</span></div>
+      <p class="tagline">Anggaran rumah tangga Keluarga Santoso — Jakarta</p>
+      <div class="spacer"></div>
+      <div class="month-picker">
+        <label for="month-select">Bulan</label>
+        <select id="month-select"></select>
+      </div>
+    </div>
+    <nav class="mainnav" aria-label="Navigasi utama">
+      <a href="#/">Dashboard</a>
+      <a href="#/transaksi">Transaksi</a>
+      <a href="#/anggaran">Anggaran</a>
+      <a href="#/tujuan">Tujuan Menabung</a>
+      <a href="#/tagihan">Tagihan Rutin</a>
+      <a href="#/laporan">Laporan</a>
+    </nav>
+  </header>
+
+  <main class="page" id="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    <div class="tip">
+      <b>Tips bulan ini:</b> Belanja Harian sudah melewati limit Rp4.000.000 — belanja pasar berikutnya pakai sisa amplop Hiburan, dan pindahkan sisa uang akhir bulan ke Dana Darurat. Data di situs ini tersimpan di perangkat Anda sendiri (<span id="month-label">November 2026</span>).
+    </div>
+    <p style="margin:12px 0 0">Dompet Keluarga © <span id="year">2026</span> Keluarga Santoso · Dibuat untuk mengelola uang rumah tangga, bukan untuk dijual. Semua angka dalam Rupiah; tidak ada data yang dikirim ke mana pun.</p>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
